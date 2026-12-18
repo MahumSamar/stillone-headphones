@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#191614">
+  <meta name="description" content="Stillone is a fictional headphone product concept."><title>Stillone — Headphone concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script type="module" src="vendor/model-viewer.min.js"></script><script src="main.js" defer></script>
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation"><a href="#top" class="nav__name">STILLONE</a><div class="nav__actions"><a class="button button--explore" href="#experience">EXPLORE</a><div class="nav__cart" id="nav-cart" aria-label="Cart, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4h2l2 11h11.3l2.1-8H5.3"/><circle cx="8.5" cy="19.5" r="1"/><circle cx="17" cy="19.5" r="1"/></svg><span class="cart-count" id="cart-count" hidden>0</span></div></div></nav>
+  <div class="product-stage" aria-hidden="true">
+    <model-viewer id="halo-model" src="assets/halo.glb" poster="assets/halo-poster.png" alt="" camera-orbit="90deg 90deg 2.5m" camera-target="0m 0m 0m" field-of-view="32deg" environment-image="neutral" exposure="1.25" shadow-intensity="0" interaction-prompt="none" loading="eager" reveal="auto">
+      <div class="model-loading" slot="poster"><img src="assets/halo-poster.png" alt=""><span>Loading model</span></div>
+    </model-viewer>
+  </div>
+  <main>
+    <section class="panel panel--hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-title"><h1 id="hero-title">STILLONE</h1></div>
+      <img class="static-product static-product--hero" src="assets/halo-poster.png" alt="Champagne and espresso over-ear headphones">
+    </section>
+    <section class="panel panel--experience" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-heading section-heading--bottom" id="experience-title">The form.</h2>
+      <div class="callouts" aria-label="Visible product details">
+        <div class="callout callout--one"><span class="callout__line" aria-hidden="true"></span><span>Padded headband</span></div>
+        <div class="callout callout--two"><span class="callout__line" aria-hidden="true"></span><span>Rounded ear cups</span></div>
+        <div class="callout callout--three"><span class="callout__line" aria-hidden="true"></span><span>Satin finish</span></div>
+      </div>
+      <img class="static-product" src="assets/halo-poster.png" alt="The same Halo headphones, with a padded band and rounded cups">
+    </section>
+    <section class="panel panel--detail" id="detail" aria-labelledby="detail-title">
+      <h2 class="section-heading section-heading--detail" id="detail-title">A closer look.</h2>
+      <img class="static-product static-product--detail" src="assets/halo-poster.png" alt="The Halo ear cup and cushion">
+    </section>
+    <section class="panel panel--final" id="final" aria-labelledby="final-title">
+      <div class="section-copy section-copy--final"><h2 id="final-title">Keep it<br>close.</h2><button class="button button--cart" id="cart-button" type="button">ADD TO CART</button><p class="cart-status" id="cart-status" role="status" aria-live="polite"></p></div>
+      <img class="static-product" src="assets/halo-poster.png" alt="The Halo headphones centered for the final view">
+    </section>
+  </main>
+</body>
+</html>
